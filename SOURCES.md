@@ -36,7 +36,9 @@
 
 1. **商业披露**：本仓库由 [逐光（zgatri.com）](https://zgatri.com/?utm_source=github&utm_medium=sources&utm_campaign=china_guide) 维护，文中包含逐光所维护的第三方卡网入口链接：
    - 个人自助通道（不可开票）：`https://catfk.com/shop/zgatri`
-   - 可开票 / 企业通道（普票 3% / 专票 4%）：`https://zgatri.trade`
+   - 可开票 / 企业通道（普票 3% / 专票 4%，常见开票项目名称：`*生产生活服务*技术服务费`）：`https://zgatri.trade`
+   - 官方客服联系：[`support@zgatri.com`](mailto:support@zgatri.com) · Telegram `@zgatri`
+   - 售后与退款边界：未成功开通全额退款（原路退回）；原号订阅周期内非违规异常掉订阅按剩余天数折算退款（违规或环境异常导致的官方封号不在掉订阅保障范围内）。
    逐光并非 OpenAI、Anthropic 或 Google 官方订阅渠道，不代表上述厂商的推荐、认证或背书。
 2. **官方规则与第三方条款分离**：OpenAI / Anthropic / Google 的地区、功能、计费与风控规则，与第三方代订阅服务的价格、质保及开票条款严格分开说明，不互相混淆推导。
 3. **不作无依据绝对承诺**：本仓库不使用“100% 不封号”“永不掉订阅”或未经官方证实的固定风控阈值表述；涉及账号安全与财务报销，均提醒读者结合官方条款与本单位财务制度自行核验。

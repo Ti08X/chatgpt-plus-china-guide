@@ -14,10 +14,11 @@
 可以，但**必须在下单前走可开票通道 [`zgatri.trade`](https://zgatri.trade)**（纯个人自助通道 `catfk.com/shop/zgatri` 不支持开票）：
 - 增值税普通发票：**+3%**
 - 增值税专用发票：**+4%**
-保留支付成功截图与订单号并提交抬头、税号（专票附开户行与账号）和收票邮箱，通常 **1–2 个工作日** 开具电子发票。详见 [开票与报销完整指南](../articles/invoice-reimbursement-guide.md)。
+- 常见开票项目名称：**`*生产生活服务*技术服务费`**
+保留支付成功截图与订单号并提交抬头、税号（专票附开户行与账号）和收票邮箱，通常 **1–2 个工作日** 开具电子发票；有疑问可联系 [`support@zgatri.com`](mailto:support@zgatri.com) 或 Telegram `@zgatri`。详见 [开票与报销完整指南](../articles/invoice-reimbursement-guide.md)。
 
 ### Q4：公司要给多位员工批量买，支持对公转账吗？
-支持。多账号原号代订阅、批量成品号、多平台组合或按月统一续费，可先整理需求清单通过 Telegram `@zgatri` 对接报价与对公转账安排。详见 [企业批量采购指南](../articles/enterprise-bulk-procurement.md)。
+支持。多账号原号代订阅、**大批量采购**成品号、多平台组合或按月统一续费，可先整理需求清单通过客服邮箱 [`support@zgatri.com`](mailto:support@zgatri.com) 或 Telegram `@zgatri` 对接报价与**企业对公转账**安排。详见 [企业批量采购指南](../articles/enterprise-bulk-procurement.md)。
 
 ### Q5：GPT-6 Astra 出来后，一定要升 Pro 100 / 200 / 500 吗？
 不一定。先检查常用 ChatGPT、Work 或 Codex 客户端的模型菜单是否已经可用，以及每周会被用量上限打断几次。偶尔轻度使用保留 Plus 即可；经常触顶再按需评估 Pro 5x（100 档）、10x（200 档）或 25x（500 档）。详见 [GPT-6 Astra 与 Pro 三档选档指南](../articles/gpt-6-astra-and-pro-tiers.md)。
@@ -37,8 +38,8 @@ Anthropic 对个人订阅的风控校验严格，未在账号内选「中国大�
 ### Q10：成品号和原号代订阅差在哪？能长期用吗？
 原号代订阅充到你自己注册并长期持有的账号上，历史记录归你、风险更可控；成品号由卖家交付现成账号，适合临时测试或没有海外账号的用户，到手后须立即改密、换绑邮箱并开 2FA，**不要把核心长期业务数据沉淀在成品号里**。
 
-### Q11：第三方代订阅会不会封号？质保范围怎么看？
-任何第三方都不能承诺“100% 不封号”。OpenAI / Anthropic / Google 会按自身条款、地区政策与账号行为独立风控。下单前应看清商品页条款：例如原号月卡一般按约定质保订阅周期（不保因违规或环境异常导致的官方封号），未兑换或渠道原因失败按对应商品页规则处理。
+### Q11：第三方代订阅会不会封号？未开通或掉订阅怎么退？
+任何第三方都不能承诺“100% 不封号”。OpenAI / Anthropic / Google 会按自身条款、地区政策与账号行为独立风控。逐光售后口径：**经核实未成功开通（含卡密未兑换或渠道原因开通失败）全额退款（原路退回）**；原号订阅周期内发生非违规异常掉订阅，**按剩余天数折算退款**（因账号自身违规、环境异常等引发的官方封号不在掉订阅保障范围内）。
 
 ### Q12：付款后页面关掉了 / 没跳转，去哪里查单？
-请勿重复下单付款。按付款时留下的订单信息回到对应独立卡网查询订单记录，或对照 [订单查询说明](https://zgatri.com/order/?utm_source=github&utm_medium=faq&utm_campaign=order) 找回卡密与进度。
+请勿重复下单付款。按付款时留下的订单信息回到对应独立卡网查询订单记录，或对照 [订单查询说明](https://zgatri.com/order/?utm_source=github&utm_medium=faq&utm_campaign=order) 找回卡密与进度；仍找不到可发邮件至 [`support@zgatri.com`](mailto:support@zgatri.com) 或联系 Telegram `@zgatri`。

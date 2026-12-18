@@ -2,13 +2,13 @@
 
 > 更新于 2026 年 12 月 19 日
 
-> **广告 / 商业披露：** 本文由 [逐光（zgatri.com）](https://zgatri.com/enterprise/?utm_source=github&utm_medium=article&utm_campaign=enterprise) 维护，包含逐光企业可开票通道（`zgatri.trade`）与人工对接入口（Telegram `@zgatri`）介绍。逐光并非 OpenAI、Anthropic 或 Google 官方销售渠道，不代表上述厂商的推荐、认证或背书。涉及企业合规、数据安全及财税入账时，请以贵司 IT / 法务 / 财务规定及官方条款为准。
+> **广告 / 商业披露：** 本文由 [逐光（zgatri.com）](https://zgatri.com/enterprise/?utm_source=github&utm_medium=article&utm_campaign=enterprise) 维护，包含逐光企业可开票通道（`zgatri.trade`）与人工对接入口（客服邮箱 [`support@zgatri.com`](mailto:support@zgatri.com) · Telegram `@zgatri`）介绍。逐光并非 OpenAI、Anthropic 或 Google 官方销售渠道，不代表上述厂商的推荐、认证或背书。涉及企业合规、数据安全及财税入账时，请以贵司 IT / 法务 / 财务规定及官方条款为准。
 
 **直接答案（TL;DR）**
 
 - 团队或公司给多位员工开通 ChatGPT、Claude 或 Gemini，并不必强行混用个人垫付报销：通过逐光可开票与企业采购通道 **`zgatri.trade`**，可按需求办理**多账号原号代订阅、批量 ChatGPT 成品号、对公转账、增值税普通发票（3%）或增值税专用发票（4%）**。
 - 采购前建议先向财务确认三件事：**① 所需票种（普票/专票）；② 是否必须对公转账；③ 员工是各自用个人原号还是统一分发独立账号**。
-- 多人/多档位组合或月度集中续费需求，直接通过 Telegram `@zgatri` 沟通需求清单与排期；下单保留凭证后通常 **1–2 个工作日** 开具电子发票。
+- 多人/多档位组合或月度集中续费需求，直接通过客服邮箱 [`support@zgatri.com`](mailto:support@zgatri.com) 或 Telegram `@zgatri` 沟通需求清单与排期；常见开票项目名称为 **`*生产生活服务*技术服务费`**，下单保留凭证后通常 **1–2 个工作日** 开具电子发票。
 
 ---
 
@@ -46,7 +46,7 @@
 ## 三、四步企业采购与开票流程
 
 1. **内部确认清单**：统计平台、档位、数量、票种（普票 3% / 专票 4%）、是否需要对公转账以及收票邮箱。
-2. **确认报价与通道**：零散少量可直接在 `zgatri.trade` 自主下单；多平台组合、批量成品号或需对公转账时，提前通过 Telegram `@zgatri` 核对数量、交付时间与开票细节。
+2. **确认报价与通道**：零散少量可直接在 `zgatri.trade` 自主下单；多平台组合、**大批量采购**成品号或需**企业对公转账**时，提前通过客服邮箱 [`support@zgatri.com`](mailto:support@zgatri.com) 或 Telegram `@zgatri` 核对数量、交付时间与开票细节。
 3. **付款与凭证留存**：完成支付后保存订单号、转账回单或支付成功截图。
 4. **交付与开票核验**：按约定完成各账号激活/交付；提交抬头、纳税人识别号（专票附开户行与账号）及收票邮箱，通常 **1–2 个工作日** 开具电子发票并交由财务核验入账。
 

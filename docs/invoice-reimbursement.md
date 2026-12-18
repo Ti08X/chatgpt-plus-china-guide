@@ -7,7 +7,7 @@
 **直接答案（TL;DR）**
 
 - OpenAI、Anthropic、Google 官方只出具英文收据（Receipt / Invoice），无法作为国内企业财务报销或抵扣用的增值税发票（参考 [国家税务总局答复](https://www.chinatax.gov.cn/chinatax/c102449/c5222168/content.html)）。
-- 需要报销或企业采购时，请直接走可开票通道 **[`zgatri.trade`](https://zgatri.trade)**（**不要**在纯个人自助通道 `catfk.com/shop/zgatri` 下单），支持 **增值税普通发票（3%）** 与 **增值税专用发票（4%）**，下单后保留支付凭证联系客服，通常 **1–2 个工作日** 出电子发票；团队批量采购支持**对公转账**。
+- 需要报销或企业采购时，请直接走可开票通道 **[`zgatri.trade`](https://zgatri.trade)**（**不要**在纯个人自助通道 `catfk.com/shop/zgatri` 下单），支持 **增值税普通发票（3%）** 与 **增值税专用发票（4%）**（常见开票项目名称：**`*生产生活服务*技术服务费`**），下单后保留支付凭证联系 [`support@zgatri.com`](mailto:support@zgatri.com) 或 Telegram `@zgatri`，通常 **1–2 个工作日** 出电子发票；团队**大批量采购**支持**企业对公转账**。
 
 ---
 
@@ -41,7 +41,7 @@
 
 ## 四步完成报销与企业批量对接
 
-1. **选对通道下单**：在 [`zgatri.trade`](https://zgatri.trade) 挑选对应可开票单品完成付款（批量或多账号需求可先联系 Telegram `@zgatri` 报价与安排对公转账）。
+1. **选对通道下单**：在 [`zgatri.trade`](https://zgatri.trade) 挑选对应可开票单品完成付款（**大批量采购**或多账号需求可先联系客服邮箱 [`support@zgatri.com`](mailto:support@zgatri.com) 或 Telegram `@zgatri` 报价与安排**企业对公转账**）。
 2. **保存凭证**：保留支付成功截图与订单号。
 3. **提交开票资料**：向客服提供发票抬头、纳税人识别号、接收邮箱（专票需附开户行及账号）。
 4. **查收电子发票**：核对无误后 **1–2 个工作日**内发送电子发票，即可按公司流程报销入账。
