@@ -1,0 +1,44 @@
+# 官方资料与事实来源索引（SOURCES）
+
+> 最后更新：2026 年 12 月 19 日
+
+本页集中维护本仓库所有引用的官方文档、政策与财税参考入口。各 AI 厂商的地区政策、定价、额度与账号条款均可能随时间调整；如本文整理与官方页面冲突，请以对应官方页面及账号内实时显示为准。
+
+## OpenAI（ChatGPT / Codex）官方资料
+
+- [ChatGPT Supported Countries and Territories](https://help.openai.com/en/articles/7947663-chatgpt-supported-countries-and-territories)：OpenAI 当前支持的国家与地区范围。
+- [Multi-currency billing](https://help.openai.com/en/articles/10421635-multi-currency-billing)：网页订阅支持的结算币种、付款方式，以及 App Store / Google Play 结算说明。
+- [Why was my credit card declined?](https://help.openai.com/en/articles/7232916-why-was-my-credit-card-declined)：银行卡被拒时的账单信息、发卡机构、3D Secure / SCA 与支持地区排查步骤。
+- [About ChatGPT Pro tiers](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers)：ChatGPT Pro 100 / 200 / 500 档位的定价、每周包含用量及加速选项说明。
+- [ChatGPT Work and Codex](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex)：Chat、Work 与 Codex 的界面、模型可用性及共享额度机制。
+- [Using Codex with your ChatGPT plan](https://help.openai.com/en/articles/11369540)：各 ChatGPT 套餐中使用 Codex 的规则、可用范围及用量限制说明。
+- [Why Was My OpenAI Account Deactivated?](https://help.openai.com/en/articles/10562188)：账号停用的常见原因、官方申诉流程与建议准备的材料。
+- [OpenAI Account Sharing Policy](https://help.openai.com/en/articles/10471989-openai-account-sharing-policy)：个人账号在多台自有设备上的使用范围与凭据共享边界。
+- [OpenAI Terms of Use](https://openai.com/policies/row-terms-of-use/)：个人账号凭据安全、地区使用与账号合规条款。
+- [OpenAI Official Appeal Form](https://openai.com/form/appeal/)：无法访问停用通知邮件时使用的官方申诉入口。
+- [OpenAI Status](https://status.openai.com/)：模型响应异常、报错或服务波动时的官方状态页。
+
+## Anthropic（Claude）官方资料
+
+- [Anthropic Help Center](https://support.anthropic.com/)：Claude 订阅、账单、身份验证与账号安全帮助中心。
+- [Anthropic Status](https://status.anthropic.com/)：Claude 与 API 服务运行状态页。
+
+## Google（Gemini / Google One）官方资料
+
+- [Google One Help Center](https://support.google.com/googleone)：Google One 存储方案、家庭组规则、付款资料与订阅管理说明。
+- [Google Payments 付款资料管理](https://payments.google.com/)：查看、管理或关闭历史付款资料的官方入口。
+
+## 国内财税与报销参考
+
+- [国家税务总局：境外收据能否作为税前扣除凭证](https://www.chinatax.gov.cn/chinatax/c102449/c5222168/content.html)：境外发票或具有发票性质的收款凭证用于税前扣除时的相关证明与财务审核口径。
+
+## 维护原则与商业披露
+
+1. **商业披露**：本仓库由 [逐光（zgatri.com）](https://zgatri.com/?utm_source=github&utm_medium=sources&utm_campaign=china_guide) 维护，文中包含逐光所维护的第三方卡网入口链接：
+   - 个人自助通道（不可开票）：`https://catfk.com/shop/zgatri`
+   - 可开票 / 企业通道（普票 3% / 专票 4%）：`https://zgatri.trade`
+   逐光并非 OpenAI、Anthropic 或 Google 官方订阅渠道，不代表上述厂商的推荐、认证或背书。
+2. **官方规则与第三方条款分离**：OpenAI / Anthropic / Google 的地区、功能、计费与风控规则，与第三方代订阅服务的价格、质保及开票条款严格分开说明，不互相混淆推导。
+3. **不作无依据绝对承诺**：本仓库不使用“100% 不封号”“永不掉订阅”或未经官方证实的固定风控阈值表述；涉及账号安全与财务报销，均提醒读者结合官方条款与本单位财务制度自行核验。
+4. **代订阅口径说明**：逐光自身服务统一表述为“原号代订阅 / 代订阅”，免提供登录密码；文中仅在对比行业常见搜索词时客观提及“代充”一词。
+5. **价格与库存时效**：仓库内人民币价格均为 `2026-12` 期间的公开参考价，实际下单价格、税点与库存以对应独立卡网商品页实时展示为准。

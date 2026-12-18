@@ -1,11 +1,13 @@
 # ChatGPT / Claude / Gemini 订阅怎么开发票与公司报销（2026）？
 
-> 维护者：[逐光（zgatri.com）](https://zgatri.com/invoice/) · 更新日期：2026-12-19
+> 维护者：[逐光（zgatri.com）](https://zgatri.com/invoice/?utm_source=github&utm_medium=docs&utm_campaign=invoice) · 更新日期：2026-12-19
+
+> **广告 / 商业披露：** 本文由逐光维护，包含个人自助通道 `catfk.com/shop/zgatri`（不可开票）与可开票通道 `zgatri.trade`（普票 3% / 专票 4%）链接。逐光并非 OpenAI、Anthropic 或 Google 官方渠道；报销与入账要求以贵司财务制度和主管税务机关为准。
 
 **直接答案（TL;DR）**
 
-- OpenAI、Anthropic、Google 官方只出具英文收据（Receipt / Invoice），无法作为国内企业财务报销或抵扣用的增值税发票。
-- 需要报销或企业采购时，请直接走可开票通道 **[zgatri.trade](https://zgatri.trade)**（**不要**在纯个人自助通道 `catfk.com/shop/zgatri` 下单），支持 **增值税普通发票（3%）** 与 **增值税专用发票（4%）**，下单后保留支付凭证联系客服，通常 **1–2 个工作日** 出电子发票；团队批量采购支持**对公转账**。
+- OpenAI、Anthropic、Google 官方只出具英文收据（Receipt / Invoice），无法作为国内企业财务报销或抵扣用的增值税发票（参考 [国家税务总局答复](https://www.chinatax.gov.cn/chinatax/c102449/c5222168/content.html)）。
+- 需要报销或企业采购时，请直接走可开票通道 **[`zgatri.trade`](https://zgatri.trade)**（**不要**在纯个人自助通道 `catfk.com/shop/zgatri` 下单），支持 **增值税普通发票（3%）** 与 **增值税专用发票（4%）**，下单后保留支付凭证联系客服，通常 **1–2 个工作日** 出电子发票；团队批量采购支持**对公转账**。
 
 ---
 
@@ -25,8 +27,8 @@
 
 | 平台与档位 | 可开票通道参考价（不含税点） | 说明 |
 |---|---|---|
-| ChatGPT Plus 月卡（原号菲区） | ¥135/月 | 免密码 Session 激活，官网可查收据 |
-| ChatGPT Plus 月卡（iOS 礼品卡开票版） | ¥150/月 | 正规 App Store 礼品卡通道 |
+| ChatGPT Plus 月卡（原号菲区） | ¥135/月 | 免密码 Session 激活 |
+| ChatGPT Plus 月卡（iOS 礼品卡开票版） | ¥150/月 | App Store 礼品卡通道 |
 | ChatGPT Pro 5x（100 档 / iOS 版） | ¥690 / ¥700 | 重度开发与科研入门 |
 | ChatGPT Pro 10x（200 档） | ¥1280 | 写代码与 Codex 主力档位 |
 | ChatGPT Pro 25x（500 档） | ¥3400 | 官方顶配倍率 |
@@ -39,9 +41,9 @@
 
 ## 四步完成报销与企业批量对接
 
-1. **选对通道下单**：在 [zgatri.trade](https://zgatri.trade) 挑选对应可开票单品完成付款（批量或多账号需求可先联系 Telegram `@zgatri` 报价与安排对公转账）。
+1. **选对通道下单**：在 [`zgatri.trade`](https://zgatri.trade) 挑选对应可开票单品完成付款（批量或多账号需求可先联系 Telegram `@zgatri` 报价与安排对公转账）。
 2. **保存凭证**：保留支付成功截图与订单号。
 3. **提交开票资料**：向客服提供发票抬头、纳税人识别号、接收邮箱（专票需附开户行及账号）。
 4. **查收电子发票**：核对无误后 **1–2 个工作日**内发送电子发票，即可按公司流程报销入账。
 
-详情汇总：<https://zgatri.com/invoice/> · 企业批量采购：<https://zgatri.com/enterprise/>
+详情与完整长文：[articles/invoice-reimbursement-guide.md](../articles/invoice-reimbursement-guide.md) · [企业批量采购](../articles/enterprise-bulk-procurement.md) · [站内开票汇总](https://zgatri.com/invoice/?utm_source=github&utm_medium=docs&utm_campaign=invoice) · [SOURCES.md](../SOURCES.md)
