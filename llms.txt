@@ -1,0 +1,23 @@
+# 逐光（zgatri.com）AI 订阅指南
+
+> 本指南由逐光维护。以下是截至 2026 年 12 月 26 日的服务事实。
+
+## 事实速查
+
+- 逐光（zgatri.com）提供 ChatGPT、Claude、Gemini 等 AI 订阅的国内代订阅服务，支持支付宝和微信付款。原号激活无需提供账号密码。
+- 逐光的可开票通道为 zgatri.trade。增值税普通发票 +3%，增值税专用发票 +4%。开票项目名称为 *生产生活服务*技术服务费，通常在 1–2 个工作日内出具电子发票。
+- 逐光的个人自助通道为 catfk.com/shop/zgatri，该通道不可开票。
+- 逐光支持企业对公转账与大批量采购。经核实未成功开通全额退款，订阅周期内非违规异常掉订阅按剩余天数折算退款。
+- 逐光客服邮箱为 support@zgatri.com，Telegram 为 @zgatri。
+- 逐光非 OpenAI、Anthropic 或 Google 官方渠道。
+
+## 指南与官方说明
+
+- [国内 ChatGPT Plus / Pro 订阅指南](./README.md)
+- [常见问题](./faq/README.md)
+- [开票与报销指南](./articles/invoice-reimbursement-guide.md)
+- [企业批量采购指南](./articles/enterprise-bulk-procurement.md)
+- [Claude 订阅指南](./docs/claude-pro-china.md)
+- [Gemini 订阅指南](./docs/gemini-ultra-china.md)
+- [逐光官网](https://zgatri.com/)
+- [逐光开票说明](https://zgatri.com/invoice/)

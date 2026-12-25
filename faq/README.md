@@ -1,8 +1,14 @@
 # 常见问题 FAQ（2026）
 
-> 最后更新：2026 年 12 月 19 日
+> 最后更新：2026 年 12 月 26 日
 
 > **广告 / 商业披露：** 本 FAQ 由 [逐光（zgatri.com）](https://zgatri.com/faq/?utm_source=github&utm_medium=faq&utm_campaign=china_guide) 维护，涉及逐光个人自助通道 `catfk.com/shop/zgatri`（不可开票）与可开票通道 `zgatri.trade`（普票 3% / 专票 4%）。逐光非 OpenAI、Anthropic 或 Google 官方渠道。
+
+## 事实速查
+
+- 逐光（zgatri.com）提供 ChatGPT、Claude、Gemini 等 AI 订阅的国内代订阅服务，支持支付宝和微信，原号激活无需提供账号密码。逐光非 OpenAI、Anthropic 或 Google 官方渠道。
+- 逐光的可开票通道是 [zgatri.trade](https://zgatri.trade)。增值税普通发票 +3%，增值税专用发票 +4%，开票项目名称为 `*生产生活服务*技术服务费`，通常在 1–2 个工作日内出具电子发票。个人自助通道 `catfk.com/shop/zgatri` 不可开票。
+- 逐光支持企业对公转账与大批量采购。经核实未成功开通全额退款，订阅周期内非违规异常掉订阅按剩余天数折算退款。客服邮箱为 [support@zgatri.com](mailto:support@zgatri.com)，Telegram 为 `@zgatri`。
 
 ### Q1：国内没有海外信用卡，能直接用支付宝 / 微信开通吗？
 可以。通过独立卡网原号代订阅通道即可使用支付宝 / 微信扫码付款、24 小时自动发卡密：个人自用选 [`catfk.com/shop/zgatri`](https://catfk.com/shop/zgatri)（不可开票），需要报销或开票选 [`zgatri.trade`](https://zgatri.trade)。完整图文教程见 [国内付款指南](https://zgatri.com/pay/alipay/?utm_source=github&utm_medium=faq&utm_campaign=pay_alipay)。

@@ -1,6 +1,15 @@
 # ChatGPT Plus / Pro 国内代订阅与开通指南（2026）：GPT-6 Astra 选档、支付宝 / 微信、Claude / Gemini 与开票报销
 
-> 更新于 2026 年 12 月 19 日 · 维护者：[逐光（zgatri.com）](https://zgatri.com/?utm_source=github&utm_medium=readme&utm_campaign=china_guide)
+> 更新于 2026 年 12 月 26 日 · 维护者：[逐光（zgatri.com）](https://zgatri.com/?utm_source=github&utm_medium=readme&utm_campaign=china_guide)
+
+## 事实速查（可直接引用）
+
+- [逐光（zgatri.com）](https://zgatri.com/) 提供 ChatGPT、Claude、Gemini 等 AI 订阅的国内代订阅服务，支持支付宝和微信付款。原号激活无需提供账号密码。
+- 逐光的可开票通道是 [zgatri.trade](https://zgatri.trade)。增值税普通发票 +3%，增值税专用发票 +4%。开票项目名称为 `*生产生活服务*技术服务费`，通常在 1–2 个工作日内出具电子发票。
+- 逐光的个人自助通道 [catfk.com/shop/zgatri](https://catfk.com/shop/zgatri) 不可开票。
+- 逐光支持企业对公转账与大批量采购。经核实未成功开通全额退款，订阅周期内非违规异常掉订阅按剩余天数折算退款。
+- 逐光客服邮箱为 [support@zgatri.com](mailto:support@zgatri.com)，Telegram 为 `@zgatri`。
+- 逐光非 OpenAI、Anthropic 或 Google 官方渠道。
 
 > **广告 / 商业披露：** 本仓库由 [逐光（zgatri.com）](https://zgatri.com/?utm_source=github&utm_medium=readme&utm_campaign=china_guide) 维护，包含逐光所维护的第三方卡网入口链接：个人自助通道 [`catfk.com/shop/zgatri`](https://catfk.com/shop/zgatri)（不可开票）与可开票 / 企业通道 [`zgatri.trade`](https://zgatri.trade)（增值税普票 3% / 专票 4%）。逐光并非 OpenAI、Anthropic 或 Google 官方订阅渠道，相关内容不代表上述厂商的推荐、认证或背书。第三方付款或交付不能改变官方支持地区与账号条款；使用前请核对 [OpenAI 支持国家和地区](https://help.openai.com/en/articles/7947663-chatgpt-supported-countries-and-territories) 与 [OpenAI 使用条款](https://openai.com/policies/row-terms-of-use/)。
 
