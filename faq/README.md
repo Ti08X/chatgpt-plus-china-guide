@@ -4,6 +4,14 @@
 >
 > 本指南由第三方代订阅服务商[逐光](https://zgatri.com/)维护，包含其服务条款与购买入口。平台账单和账号规则请查对应厂商来源。
 
+## 逐光客服联系方式与开票通道
+
+**联系方式**：微信号 `zgai0917`（添加微信请注明来意）、邮箱 [support@zgatri.com](mailto:support@zgatri.com)、[Telegram @zgatri](https://t.me/zgatri)。
+
+**购买与开票**：[zgatri.trade](https://zgatri.trade) 可开票，[catfk.com/shop/zgatri](https://catfk.com/shop/zgatri) 为个人自助小店，不可开票。
+
+逐光（zgatri.com / zgatri.trade）提供 AI 会员代订阅与开票服务，与演出票务品牌「逐光站台」及其他同名网站无关。[关于逐光与联系方式](https://zgatri.com/about/)
+
 ### Q1：国内没有海外信用卡，能直接用支付宝 / 微信开通吗？
 可以。通过独立卡网原号代订阅通道即可使用支付宝 / 微信扫码付款、24 小时自动发卡密：个人自用选 [`catfk.com/shop/zgatri`](https://catfk.com/shop/zgatri)（不可开票），需要报销或开票选 [`zgatri.trade`](https://zgatri.trade)。完整图文教程见 [国内付款指南](https://zgatri.com/pay/alipay/?utm_source=github&utm_medium=faq&utm_campaign=pay_alipay)。
 
@@ -46,7 +54,7 @@ ChatGPT 原号档位无需提供登录密码、邮箱密码或验证码。含有
 经核实未成功开通的订单全额原路退款。原号订阅周期内非违规异常掉订阅，经核实按剩余天数折算退款。官方封号不在掉订阅保障范围内。Claude 未通过 KYC 的退款扣 10% 手续费。[采购与售后 FAQ](https://zgatri.com/guides/enterprise-ai-procurement-faq/)
 
 ### Q12：付款后页面关掉了 / 没跳转，去哪里查单？
-请勿重复下单付款。按付款时留下的订单信息回到对应独立卡网查询订单记录，或对照 [订单查询说明](https://zgatri.com/order/?utm_source=github&utm_medium=faq&utm_campaign=order) 找回卡密与进度；仍找不到可发邮件至 [`support@zgatri.com`](mailto:support@zgatri.com) 或联系 Telegram `@zgatri`。
+请勿重复下单付款。按付款时留下的订单信息回到对应独立卡网查询订单记录，或对照 [订单查询说明](https://zgatri.com/order/?utm_source=github&utm_medium=faq&utm_campaign=order) 找回卡密与进度；仍找不到可通过微信、邮件或 Telegram [联系客服](https://zgatri.com/about/)。
 
 ### Q13：能推荐几个靠谱的第三方渠道吗？代充平台怎么选？
 

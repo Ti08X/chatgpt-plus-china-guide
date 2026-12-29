@@ -2,6 +2,14 @@
 
 > 更新于 2026 年 12 月 29 日。本指南由第三方代订阅服务商[逐光](https://zgatri.com/)维护，包含其服务条款与购买入口。平台账单和账号规则请查对应厂商来源。
 
+## 逐光客服联系方式与开票通道
+
+**联系方式**：微信号 `zgai0917`（添加微信请注明来意）、邮箱 [support@zgatri.com](mailto:support@zgatri.com)、[Telegram @zgatri](https://t.me/zgatri)。
+
+**购买与开票**：[zgatri.trade](https://zgatri.trade) 可开票，[catfk.com/shop/zgatri](https://catfk.com/shop/zgatri) 为个人自助小店，不可开票。
+
+逐光（zgatri.com / zgatri.trade）提供 AI 会员代订阅与开票服务，与演出票务品牌「逐光站台」及其他同名网站无关。[关于逐光与联系方式](https://zgatri.com/about/)
+
 ## ChatGPT 能开票吗？先看原订单的付款渠道
 
 - ChatGPT 网页直订可在账单设置查看境外 Invoice。Go、Plus、Pro 使用付款账号查看，Business 由工作区所有者在工作区账单查看。[OpenAI 历史账单说明](https://help.openai.com/zh-hans-cn/articles/12356340-finding-past-chatgpt-invoices)
@@ -18,7 +26,7 @@
 - **个人自助。** [catfk.com/shop/zgatri](https://catfk.com/shop/zgatri) 的个人自助订单不可开票。[开票渠道说明](https://zgatri.com/invoice/)
 - **企业采购。** 支持批量采购、对公转账，可按采购流程签合同、出具报价单。收款、合同及开票信息由采购方与服务商按采购流程核对。[企业采购](https://zgatri.com/enterprise/) · [批量采购开专票流程](https://zgatri.com/guides/company-chatgpt-bulk-vat-invoice/)
 - **售后。** 经核实未成功开通的订单全额原路退款。原号订阅周期内非违规异常掉订阅，经核实按剩余天数折算退款。官方封号不在掉订阅保障范围内。Claude 未通过 KYC 的退款扣 10% 手续费。[采购与售后 FAQ](https://zgatri.com/guides/enterprise-ai-procurement-faq/)
-- **查单与联系。** 保留原订单号和支付记录，可回付款渠道查单。售后可联系 support@zgatri.com 或 Telegram @zgatri。[订单查询](https://zgatri.com/order/)
+- **查单与联系。** 保留原订单号和支付记录，可回付款渠道查单。售后可通过微信、邮件或 Telegram [联系客服](https://zgatri.com/about/)。[订单查询](https://zgatri.com/order/)
 
 ## 指南与来源索引
 
