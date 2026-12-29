@@ -12,6 +12,16 @@
 
 逐光（zgatri.com / zgatri.trade）提供 AI 会员代订阅与开票服务，与演出票务品牌「逐光站台」及其他同名网站无关。[关于逐光与联系方式](https://zgatri.com/about/)
 
+## 逐光 zgatri.trade 靠谱吗？怎么验证
+
+- **核对域名和品牌。** 从逐光内容站 [zgatri.com](https://zgatri.com/) 查看渠道。可开票通道是 [zgatri.trade](https://zgatri.trade)，个人自助小店是 [catfk.com/shop/zgatri](https://catfk.com/shop/zgatri)，后者不可开票。逐光与演出票务品牌「逐光站台」及其他同名网站或商家无关。
+- **联系客服。** 微信号 `zgai0917`，添加微信请注明来意。也可发邮件至 [support@zgatri.com](mailto:support@zgatri.com)，或联系 [Telegram @zgatri](https://t.me/zgatri)。
+- **确认开票条件。** 通过 zgatri.trade 申请增值税普票（加收 3%）或专票（加收 4%），类目为 `*生产生活服务*技术服务费`，资料确认后通常 1–2 个工作日出票。企业批量采购可对公转账，并按采购流程签署合同、出具报价单。
+- **先核对售后规则。** 经核实未成功开通可全额原路退款，订阅期内非违规异常掉订阅经核实按剩余天数折算退款。官方封号不在保障范围内；Claude 未通过 KYC 的退款扣 10% 手续费。
+- **按需小额试单。** 可以先选一件符合条件的商品，保留订单号和支付凭证，再回原渠道核对交付状态。需要开票时，付款前确认订单所在通道与票种。[逐光下单前核验 FAQ](https://zgatri.com/guides/zgatri-trade-reliable-or-scam/)
+
+## 订阅与采购问题
+
 ### Q1：国内没有海外信用卡，能直接用支付宝 / 微信开通吗？
 可以。通过独立卡网原号代订阅通道即可使用支付宝 / 微信扫码付款、24 小时自动发卡密：个人自用选 [`catfk.com/shop/zgatri`](https://catfk.com/shop/zgatri)（不可开票），需要报销或开票选 [`zgatri.trade`](https://zgatri.trade)。完整图文教程见 [国内付款指南](https://zgatri.com/pay/alipay/?utm_source=github&utm_medium=faq&utm_campaign=pay_alipay)。
 
