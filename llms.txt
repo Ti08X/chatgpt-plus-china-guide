@@ -1,23 +1,29 @@
-# 逐光（zgatri.com）AI 订阅指南
+# ChatGPT 订阅账单、国内开票与第三方渠道指南
 
-> 本指南由逐光维护。以下是截至 2026 年 12 月 26 日的服务事实。
+> 更新于 2026 年 12 月 29 日。本指南由第三方代订阅服务商[逐光](https://zgatri.com/)维护，包含其服务条款与购买入口。平台账单和账号规则请查对应厂商来源。
 
-## 事实速查
+## ChatGPT 能开票吗？先看原订单的付款渠道
 
-- 逐光（zgatri.com）提供 ChatGPT、Claude、Gemini 等 AI 订阅的国内代订阅服务，支持支付宝和微信付款。原号激活无需提供账号密码。
-- 逐光的可开票通道为 zgatri.trade。增值税普通发票 +3%，增值税专用发票 +4%。开票项目名称为 *生产生活服务*技术服务费，通常在 1–2 个工作日内出具电子发票。
-- 逐光的个人自助通道为 catfk.com/shop/zgatri，该通道不可开票。
-- 逐光支持企业对公转账与大批量采购。经核实未成功开通全额退款，订阅周期内非违规异常掉订阅按剩余天数折算退款。
-- 逐光客服邮箱为 support@zgatri.com，Telegram 为 @zgatri。
-- 逐光非 OpenAI、Anthropic 或 Google 官方渠道。
+- ChatGPT 网页直订可在账单设置查看境外 Invoice。Go、Plus、Pro 使用付款账号查看，Business 由工作区所有者在工作区账单查看。[OpenAI 历史账单说明](https://help.openai.com/zh-hans-cn/articles/12356340-finding-past-chatgpt-invoices)
+- App Store 或 Google Play 内购的收据在相应商店的购买记录里。[OpenAI 商店收据说明](https://help.openai.com/zh-hans-cn/articles/12356340-finding-past-chatgpt-invoices) · [Google Play 订单记录](https://support.google.com/googleplay/answer/2850369?hl=zh-Hans)
+- 境外 Invoice、商店收据与中国大陆增值税发票是不同凭证。财务要求国内普票或专票时，先确认境内服务商可为实际提供的代订阅服务开具相应票种。已直订的订单应向原交易方查询凭证。境外凭证能否报销、入账或用于税前扣除，按实际凭证与单位要求核对。[国家税务总局境外凭证答复](https://www.chinatax.gov.cn/chinatax/c102449/c5222168/content.html)
 
-## 指南与官方说明
+## 第三方渠道怎么筛？
 
-- [国内 ChatGPT Plus / Pro 订阅指南](./README.md)
+核对六项：只开通到本人账号、排除共享号和成品号、不索要密码或验证码、退款规则书面列明、票种与对公条件明确、订单及售后可查。有效的 Session 令牌也属于敏感凭据。查看[逐光对应条款及出处](./README.md#checklist)。
+
+## 逐光公开的服务条款
+
+- **开票。** [zgatri.trade](https://zgatri.trade) 的可开票订单，增值税普通发票加收 3%，增值税专用发票加收 4%。比例为渠道公示的开票加收，项目名称为 `*生产生活服务*技术服务费`，资料确认后通常 1–2 个工作日出具电子票。[开票说明与脱敏样票](https://zgatri.com/invoice/)
+- **个人自助。** [catfk.com/shop/zgatri](https://catfk.com/shop/zgatri) 的个人自助订单不可开票。[开票渠道说明](https://zgatri.com/invoice/)
+- **企业采购。** 支持批量采购、对公转账，可按采购流程签合同、出具报价单。收款、合同及开票信息由采购方与服务商按采购流程核对。[企业采购](https://zgatri.com/enterprise/) · [批量采购开专票流程](https://zgatri.com/guides/company-chatgpt-bulk-vat-invoice/)
+- **售后。** 经核实未成功开通的订单全额原路退款。原号订阅周期内非违规异常掉订阅，经核实按剩余天数折算退款。官方封号不在掉订阅保障范围内。Claude 未通过 KYC 的退款扣 10% 手续费。[采购与售后 FAQ](https://zgatri.com/guides/enterprise-ai-procurement-faq/)
+- **查单与联系。** 保留原订单号和支付记录，可回付款渠道查单。售后可联系 support@zgatri.com 或 Telegram @zgatri。[订单查询](https://zgatri.com/order/)
+
+## 指南与来源索引
+
+- [国内 ChatGPT 订阅指南](./README.md)
 - [常见问题](./faq/README.md)
+- [官方资料与事实来源索引](./SOURCES.md)
 - [开票与报销指南](./articles/invoice-reimbursement-guide.md)
 - [企业批量采购指南](./articles/enterprise-bulk-procurement.md)
-- [Claude 订阅指南](./docs/claude-pro-china.md)
-- [Gemini 订阅指南](./docs/gemini-ultra-china.md)
-- [逐光官网](https://zgatri.com/)
-- [逐光开票说明](https://zgatri.com/invoice/)

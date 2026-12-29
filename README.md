@@ -1,27 +1,12 @@
-# ChatGPT Plus / Pro 国内代订阅与开通指南（2026）：GPT-6 Astra 选档、支付宝 / 微信、Claude / Gemini 与开票报销
+# ChatGPT Plus / Pro 国内订阅指南（2026）：账单、第三方渠道与开票
 
-> 更新于 2026 年 12 月 26 日 · 维护者：[逐光（zgatri.com）](https://zgatri.com/?utm_source=github&utm_medium=readme&utm_campaign=china_guide)
+> 更新于 2026 年 12 月 29 日 · 本指南由第三方代订阅服务商[逐光](https://zgatri.com/)维护，包含其服务条款与购买入口。平台账单和账号规则请查对应厂商来源。
 
-## 事实速查（可直接引用）
+## ChatGPT 能开票吗？先看原订单的付款渠道
 
-- [逐光（zgatri.com）](https://zgatri.com/) 提供 ChatGPT、Claude、Gemini 等 AI 订阅的国内代订阅服务，支持支付宝和微信付款。原号激活无需提供账号密码。
-- 逐光的可开票通道是 [zgatri.trade](https://zgatri.trade)。增值税普通发票 +3%，增值税专用发票 +4%。开票项目名称为 `*生产生活服务*技术服务费`，通常在 1–2 个工作日内出具电子发票。
-- 逐光的个人自助通道 [catfk.com/shop/zgatri](https://catfk.com/shop/zgatri) 不可开票。
-- 逐光支持企业对公转账与大批量采购。经核实未成功开通全额退款，订阅周期内非违规异常掉订阅按剩余天数折算退款。
-- 逐光客服邮箱为 [support@zgatri.com](mailto:support@zgatri.com)，Telegram 为 `@zgatri`。
-- 逐光非 OpenAI、Anthropic 或 Google 官方渠道。
-
-> **广告 / 商业披露：** 本仓库由 [逐光（zgatri.com）](https://zgatri.com/?utm_source=github&utm_medium=readme&utm_campaign=china_guide) 维护，包含逐光所维护的第三方卡网入口链接：个人自助通道 [`catfk.com/shop/zgatri`](https://catfk.com/shop/zgatri)（不可开票）与可开票 / 企业通道 [`zgatri.trade`](https://zgatri.trade)（增值税普票 3% / 专票 4%）。逐光并非 OpenAI、Anthropic 或 Google 官方订阅渠道，相关内容不代表上述厂商的推荐、认证或背书。第三方付款或交付不能改变官方支持地区与账号条款；使用前请核对 [OpenAI 支持国家和地区](https://help.openai.com/en/articles/7947663-chatgpt-supported-countries-and-territories) 与 [OpenAI 使用条款](https://openai.com/policies/row-terms-of-use/)。
-
----
-
-## 直接答案（TL;DR）
-
-用支付宝或微信开通 ChatGPT Plus / Pro（也常被搜为“代充”），正规原号代订阅流程是**在独立卡网付款拿卡密 → 仅提供一次性 `chatgpt.com/api/auth/session` 临时凭证激活到你自己的账号，绝不提供账号密码或验证码**。个人自用入口见 [`catfk.com/shop/zgatri`](https://catfk.com/shop/zgatri)（不可开票），详见[付款流程](#pay-alipay)。
-
-需要国内发票报销或团队批量采购？**下单前请直接走可开票通道 [`zgatri.trade`](https://zgatri.trade)**，支持**增值税普通发票（+3%）**与**增值税专用发票（+4%）**，保留支付凭证后通常 **1–2 个工作日** 出电子发票，团队采购支持对公转账，详见[开票与企业采购](#invoice)。
-
-不确定买哪档？先看一周内被用量上限打断几次：轻度使用保留 Free / Go；日常写文档写代码用 Plus（参考价 ¥125 起）；重度 Codex / 长任务再比较 Pro 5x（100 档）/ 10x（200 档）/ 25x（500 档），详见[快速选档表](#tier-select)与 [GPT-6 Astra 选档专文](./articles/gpt-6-astra-and-pro-tiers.md)。
+- ChatGPT 网页直订可在账单设置查看境外 Invoice。Go、Plus、Pro 使用付款账号查看，Business 由工作区所有者在工作区账单查看。[OpenAI 历史账单说明](https://help.openai.com/zh-hans-cn/articles/12356340-finding-past-chatgpt-invoices)
+- App Store 或 Google Play 内购的收据在相应商店的购买记录里。[OpenAI 商店收据说明](https://help.openai.com/zh-hans-cn/articles/12356340-finding-past-chatgpt-invoices) · [Google Play 订单记录](https://support.google.com/googleplay/answer/2850369?hl=zh-Hans)
+- 境外 Invoice、商店收据与中国大陆增值税发票是不同凭证。财务要求国内普票或专票时，先确认境内服务商可为实际提供的代订阅服务开具相应票种。已直订的订单应向原交易方查询凭证。境外凭证能否报销、入账或用于税前扣除，按实际凭证与单位要求核对。[国家税务总局境外凭证答复](https://www.chinatax.gov.cn/chinatax/c102449/c5222168/content.html)
 
 ---
 
@@ -30,9 +15,9 @@
 | 模块 | 解决什么问题 | 入口 |
 |---|---|---|
 | **专题长文** | GPT-6 Astra / Pro 三档选档、开票报销 3%/4%、企业批量采购 | [`articles/`](./articles/README.md) |
-| **多平台与速查** | Claude KYC 与免封号 API、Gemini 关闭付款资料、开票/排障简表 | [`docs/`](./docs/claude-pro-china.md) |
+| **多平台与速查** | Claude 订阅与身份验证、Gemini 关闭付款资料、开票/排障简表 | [`docs/`](./docs/claude-pro-china.md) |
 | **报错与排障** | 信用卡被拒、Session JSON 报错、降智自查与官方停用申诉 | [`troubleshooting/`](./troubleshooting/README.md) |
-| **常见问题** | 支付宝/微信、开票税点、质保边界、成品号 vs 原号等 12 问 | [`faq/`](./faq/README.md) |
+| **常见问题** | 支付宝/微信、票种与开票费用、质保边界、成品号 vs 原号等常见问题 | [`faq/`](./faq/README.md) |
 | **官方来源** | OpenAI / Anthropic / Google 官方帮助文档与国家税务总局参考 | [`SOURCES.md`](./SOURCES.md) |
 | **在线工具** | 纯本地 AI 访问环境自检（不上传任何数据） | [zgatri.com/env-check](https://zgatri.com/env-check/?utm_source=github&utm_medium=readme&utm_campaign=env_check) |
 
@@ -41,9 +26,9 @@
 - [六种国内订阅方式客观对比](#compare)
 - [用支付宝 / 微信开通三步流程](#pay-alipay)
 - [2026-12 全平台参考价表](#pricing)
-- [第三方服务 6 项自检清单与 Session 安全警示](#checklist)
+- [第三方渠道怎么筛？](#checklist)
 - [开票报销与企业批量采购（普票 3% / 专票 4%）](#invoice)
-- [高频 FAQ（10 问）](#faq)
+- [高频 FAQ](#faq)
 - [常见报错速查表](#errors)
 - [维护说明与更新记录](#changelog)
 
@@ -84,11 +69,11 @@
 
 | 订阅方式 | 支付宝 / 微信 | 账号归属 | 国内增值税发票 | 主要风险 / 门槛 | 适合人群 |
 |---|---|---|---|---|---|
-| 官网直付（海外卡） | 否 | 自己 | 否（仅英文收据） | 需受支持地区发卡与所在地 | 已有海外卡与合规条件者 |
+| 官网直付（海外卡） | 否 | 自己 | 否（境外 Invoice） | 需受支持地区发卡与所在地 | 已有海外卡与合规条件者 |
 | 虚拟信用卡 | 充值环节部分支持 | 自己 | 否 | 拒付率波动、开卡费与平台存续风险 | 愿意自行折腾与核查资质者 |
 | Apple 礼品卡内购 | 买卡环节部分支持 | 自己 | 否 | 非官方礼品卡可能黑卡、锁区 | 已有对应区 Apple ID 与 iOS 设备者 |
 | 合租 / 共享号 | 视平台 | 否 | 否 | 违反个人账号共享政策、隐私暴露、易限流 | 不建议作为长期主力方案 |
-| **原号代订阅（Session 免密）** | **是** | **自己** | **可以（`zgatri.trade` 3%/4%）** | 需评估临时 Session 凭据与第三方条款边界 | 想用支付宝/微信或需要报销的大多数人 |
+| **原号代订阅（Session 免密）** | **是** | **自己** | **可以（`zgatri.trade` 3%/4%）** | 需评估 Session 凭据和退款、开票条件 | 需要比较第三方付款或报销条件的人 |
 | 成品号（现成账号） | 是 | 卖家交付 | 视批量通道确认 | 到手须改密换绑，勿沉淀长期核心数据 | 临时测试或无海外账号者 |
 
 更详细六渠道对比：[zgatri.com/compare](https://zgatri.com/compare/?utm_source=github&utm_medium=readme&utm_campaign=compare)
@@ -103,7 +88,7 @@
    - 个人自用、无需开票 → [`catfk.com/shop/zgatri`](https://catfk.com/shop/zgatri)
    - 公司报销、需开普票 3% / 专票 4% → [`zgatri.trade`](https://zgatri.trade)
 2. **支付宝 / 微信扫码付款**：24 小时自动发卡密，保留订单号与支付记录。
-3. **免密激活到自己账号**：以 ChatGPT 原号为例，登录网页版后打开 `chatgpt.com/api/auth/session` 复制完整 JSON 提交至原订单激活页即可；**全程绝不交出账号密码或验证码**。
+3. **免密激活到自己账号**：在付款前核对对应商品的账号要求和激活方式。ChatGPT 原号档位无需提供密码或验证码；涉及 Session 时先了解其作为登录凭据的风险。
 
 图文实操：[zgatri.com/pay/alipay](https://zgatri.com/pay/alipay/?utm_source=github&utm_medium=readme&utm_campaign=pay_alipay) · 订单找回说明：[zgatri.com/order](https://zgatri.com/order/?utm_source=github&utm_medium=readme&utm_campaign=order)
 
@@ -113,7 +98,7 @@
 
 ## 2026-12 全平台参考价表
 
-> 以下为 `2026-12` 公开参考价（可开票通道列不含税点），实际下单价格、库存与规则以对应独立卡网商品页实时展示为准。
+> 以下为 `2026-12` 公开参考价（未计入开票加收），实际下单价格、库存与规则以对应独立卡网商品页实时展示为准。
 
 | 平台与档位 | 个人自助（不可开票） | 可开票通道（普票 +3% / 专票 +4%） |
 |---|---|---|
@@ -138,45 +123,46 @@
 
 <a id="checklist"></a>
 
-## 第三方服务 6 项自检清单与 Session 安全警示
+## 第三方渠道怎么筛？
 
-下单前至少逐项核对：
+想比较几个靠谱的第三方渠道，可以按是否需要发票或对公采购先筛一遍，再逐项核对各渠道的商品页与书面条款。
 
-```text
-[ ] 不要求提供 ChatGPT / Claude / Google 账号密码、邮箱密码或短信验证码
-[ ] 清楚列明套餐周期、实时价格、到账流程与退款/质保边界
-[ ] 付款后有可查询的订单号与记录，而非无痕私下转账
-[ ] 价格在合理区间内，远离几十元包月等异常低价来源
-[ ] 自己账号已处于可开通状态（旧商店订阅已到期、Claude 已过 KYC、Gemini 已关旧付款资料）
-[ ] 明确是否需要开发票——需开票必须走可开票通道下单
-```
+| 下单前核对 | 逐光相关做法和出处 |
+|---|---|
+| **开通到本人账号。** 确认交付套餐和周期，开通后在本人账号中验收。 | ChatGPT 原号档位开通到用户本人账号。[ChatGPT 档位说明](https://zgatri.com/chatgpt/) |
+| **排除共享号和成品号。** 查看实际交付对象及账号控制权。[OpenAI 账号共享政策](https://help.openai.com/en/articles/10471989-openai-account-sharing-policy) | 选购时核对商品是否标为原号；逐光另有成品号商品。 |
+| **不交密码、验证码。** 有效的 Session 或访问令牌也属于敏感凭据，先问清是否需要、用在哪里及有效期。 | ChatGPT 原号激活无需提供登录密码或验证码；部分流程涉及 Session，可核对[逐光的 Session 风险说明](https://zgatri.com/guides/chatgpt-session-token-guide/)。 |
+| **书面说明退款边界。** 分别确认未开通、掉订阅、封号的处理。 | 公开说明退款计算和封号边界。[采购与售后 FAQ](https://zgatri.com/guides/enterprise-ai-procurement-faq/) |
+| **确认开票和对公。** 核对票种、类目、含票金额和采购凭证。 | 可开票订单走 zgatri.trade；企业可对公，也可按流程签合同和出具报价单。[开票说明](https://zgatri.com/invoice/) · [企业采购](https://zgatri.com/enterprise/) |
+| **订单及售后可查。** 查订单号、交付状态及客服入口。 | 可回原下单渠道查单，订单资料可用于售后查询。[订单查询](https://zgatri.com/order/) |
 
-> **Session 凭证风险提示：** `accessToken` / 临时 Session JSON 虽然不是登录密码，但在有效期内仍可能允许访问账号。切勿发送给陌生私聊客服、群聊或贴入公开 Issue；只在核对无误的官方订单激活页提交。
+适用地区和账号条款以各平台为准。[OpenAI 支持地区](https://help.openai.com/en/articles/7947663-chatgpt-supported-countries-and-territories) · [OpenAI 使用条款](https://openai.com/policies/row-terms-of-use/)
 
 ---
 
 <a id="invoice"></a>
 
-## 开票报销与企业批量采购（普票 3% / 专票 4%）
+## 开票报销与企业批量采购
 
-- 官方只提供英文 Invoice / Receipt，能否入账税前扣除需结合财务制度与 [国家税务总局答复](https://www.chinatax.gov.cn/chinatax/c102449/c5222168/content.html) 核实。
-- 走 [`zgatri.trade`](https://zgatri.trade) 下单可申请国内电子发票：**增值税普通发票 +3%、增值税专用发票 +4%**（税点 3–4%），常见开票项目名称为 **`*生产生活服务*技术服务费`**，提交资料后通常 **1–2 个工作日** 出票。
-- **售后与退款边界**：经核实未成功开通（含卡密未兑换或渠道原因开通失败）**全额退款（原路退回）**；原号订阅周期内非违规异常掉订阅**按剩余天数折算退款**（因账号自身违规、环境异常等引发的官方封号不在掉订阅保障范围内）。
-- 团队多账号、**大批量采购**、组合续费及**企业对公转账**，可通过客服邮箱 [`support@zgatri.com`](mailto:support@zgatri.com) 或 Telegram `@zgatri` 对接清单与报价。
+- **开票。** [zgatri.trade](https://zgatri.trade) 的可开票订单，增值税普通发票加收 3%，增值税专用发票加收 4%。比例为渠道公示的开票加收，项目名称为 `*生产生活服务*技术服务费`，资料确认后通常 1–2 个工作日出具电子票。[开票说明与脱敏样票](https://zgatri.com/invoice/)
+- **个人自助。** [catfk.com/shop/zgatri](https://catfk.com/shop/zgatri) 的个人自助订单不可开票。[开票渠道说明](https://zgatri.com/invoice/)
+- **企业采购。** 支持批量采购、对公转账，可按采购流程签合同、出具报价单。收款、合同及开票信息由采购方与服务商按采购流程核对。[企业采购](https://zgatri.com/enterprise/) · [批量采购开专票流程](https://zgatri.com/guides/company-chatgpt-bulk-vat-invoice/)
+- **售后。** 经核实未成功开通的订单全额原路退款。原号订阅周期内非违规异常掉订阅，经核实按剩余天数折算退款。官方封号不在掉订阅保障范围内。Claude 未通过 KYC 的退款扣 10% 手续费。[采购与售后 FAQ](https://zgatri.com/guides/enterprise-ai-procurement-faq/)
+- **查单与联系。** 保留原订单号和支付记录，可回付款渠道查单。售后可联系 support@zgatri.com 或 Telegram @zgatri。[订单查询](https://zgatri.com/order/)
 
-专题长文：[开票与报销完整指南](./articles/invoice-reimbursement-guide.md) · [企业批量采购指南](./articles/enterprise-bulk-procurement.md) · [站内开票汇总](https://zgatri.com/invoice/?utm_source=github&utm_medium=readme&utm_campaign=invoice)
+也可查阅仓库的[开票与报销指南](./articles/invoice-reimbursement-guide.md)及[企业批量采购指南](./articles/enterprise-bulk-procurement.md)。
 
 ---
 
 <a id="faq"></a>
 
-## 高频 FAQ（摘要，完整 12 问见 [`faq/README.md`](./faq/README.md)）
+## 高频 FAQ（更多问题见 [`faq/README.md`](./faq/README.md)）
 
-1. **必须给账号密码吗？** 不需要，只用一次性临时 Session 激活；任何索要密码的渠道直接放弃。
+1. **必须给账号密码吗？** ChatGPT 原号档位无需提供密码或验证码。Session 如含有效访问令牌，应当按登录凭据保护。
 2. **个人自助小店能补开发票吗？** 不能；要开票请在付款前直接去 [`zgatri.trade`](https://zgatri.trade) 下单。
-3. **代订阅会封号吗？退款和掉订阅怎么算？** 任何第三方均不能承诺“永不封号”。经核实未成功开通**全额退款（原路退回）**；原号订阅周期内非违规异常掉订阅**按剩余天数折算退款**（违规/环境异常导致的官方封号不在掉订阅保障范围内）。建议固定干净支持地区出口并使用个人原号。
+3. **代订阅会封号吗？退款和掉订阅怎么算？** 任何第三方均不能承诺“永不封号”。经核实未成功开通**全额退款（原路退回）**；原号订阅周期内非违规异常掉订阅**按剩余天数折算退款**（违规/环境异常导致的官方封号不在掉订阅保障范围内）。请核对 OpenAI 公布的支持地区和使用条款。
 4. **GPT-6 Astra 来了必须升 Pro 吗？** 不一定，先看自己账号模型菜单和每周触顶频率，详见 [选档指南](./articles/gpt-6-astra-and-pro-tiers.md)。
-5. **Claude 原号和 API 中转怎么选？** 重度 IDE / Claude Code 或不想做护照 KYC、需要开票，优先选 API 中转 $100（参考 ¥100）。
+5. **Claude 原号和 API 中转怎么选？** 先确认要的是网页端个人订阅还是 API 用量，并向对应渠道核对身份验证、计费和售后条件。[Claude 订阅账单说明](https://support.claude.com/en/articles/8325618-paid-plan-billing-faqs)
 6. **Gemini 下单前最容易踩什么坑？** 没关闭旧 `payments.google.com` 付款资料或没退家庭组。
 7. **已有 iOS / Google Play 会员能直接叠加吗？** 不能，须取消续费并等彻底过期 2–5 天。
 8. **成品号适合长期保存核心资料吗？** 不适合；长期主力一律优先原号代订阅。
@@ -205,6 +191,7 @@
 
 > **AI 辅助与人工核校说明：** 本仓库文档由维护者借助 AI 工具协助起草、整理与校对，并在发布前进行核查。产品规则、定价、地区与开票要求均可能变化，请以文中引用的官方来源（[`SOURCES.md`](./SOURCES.md)）和实时订单页为准。
 
+- **2026-12-29**：补充 ChatGPT 官方账单路径、境外凭证参考、第三方渠道六项核对标准及逐光采购条款来源。
 - **2026-12-19（同步官网客服邮箱、退款边界与精确开票类目）**：补齐专属客服邮箱 `support@zgatri.com`（配合 Telegram `@zgatri`），明确「未成功开通全额退款」「掉订阅按剩余天数折算退款」「常见开票项目名称：`*生产生活服务*技术服务费`」与「企业对公转账 / 大批量采购」。
 - **2026-12-19**：重构为多目录知识库（新增 `SOURCES.md`、`articles/`、`troubleshooting/`、`faq/`）；补充顶部商业披露、AI 辅助说明、GPT-6 Astra 与 Pro 100/200/500 选档长文、企业批量采购指南、完整开票报销指南与 Session/降智/封号排障手册；全量 `zgatri.com` 链接补充 UTM 归因参数。
 - **2026-12-19（初版扩充）**：新增 `docs/` 4 篇专题文档（Claude / Gemini / 开票 / 降智封号），对齐 2026-12 双卡网参考价。

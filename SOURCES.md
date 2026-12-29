@@ -1,12 +1,13 @@
 # 官方资料与事实来源索引（SOURCES）
 
-> 最后更新：2026 年 12 月 19 日
+> 最后更新：2026 年 12 月 29 日
 
 本页集中维护本仓库所有引用的官方文档、政策与财税参考入口。各 AI 厂商的地区政策、定价、额度与账号条款均可能随时间调整；如本文整理与官方页面冲突，请以对应官方页面及账号内实时显示为准。
 
 ## OpenAI（ChatGPT / Codex）官方资料
 
 - [ChatGPT Supported Countries and Territories](https://help.openai.com/en/articles/7947663-chatgpt-supported-countries-and-territories)：OpenAI 当前支持的国家与地区范围。
+- [查找 ChatGPT 历史发票](https://help.openai.com/zh-hans-cn/articles/12356340-finding-past-chatgpt-invoices)：网页直订账单、Business 工作区发票及商店收据的查询入口。
 - [Multi-currency billing](https://help.openai.com/en/articles/10421635-multi-currency-billing)：网页订阅支持的结算币种、付款方式，以及 App Store / Google Play 结算说明。
 - [Why was my credit card declined?](https://help.openai.com/en/articles/7232916-why-was-my-credit-card-declined)：银行卡被拒时的账单信息、发卡机构、3D Secure / SCA 与支持地区排查步骤。
 - [About ChatGPT Pro tiers](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers)：ChatGPT Pro 100 / 200 / 500 档位的定价、每周包含用量及加速选项说明。
@@ -21,16 +22,25 @@
 ## Anthropic（Claude）官方资料
 
 - [Anthropic Help Center](https://support.anthropic.com/)：Claude 订阅、账单、身份验证与账号安全帮助中心。
+- [Claude 付费方案账单 FAQ](https://support.claude.com/en/articles/8325618-paid-plan-billing-faqs)：Claude 网页直订和应用商店账单的查询方式。
 - [Anthropic Status](https://status.anthropic.com/)：Claude 与 API 服务运行状态页。
 
 ## Google（Gemini / Google One）官方资料
 
 - [Google One Help Center](https://support.google.com/googleone)：Google One 存储方案、家庭组规则、付款资料与订阅管理说明。
+- [Google Play 订单记录](https://support.google.com/googleplay/answer/2850369?hl=zh-Hans)：通过 Google Play 购买的订阅或商品可在对应 Google 账号查询。
 - [Google Payments 付款资料管理](https://payments.google.com/)：查看、管理或关闭历史付款资料的官方入口。
 
 ## 国内财税与报销参考
 
 - [国家税务总局：境外收据能否作为税前扣除凭证](https://www.chinatax.gov.cn/chinatax/c102449/c5222168/content.html)：境外发票或具有发票性质的收款凭证用于税前扣除时的相关证明与财务审核口径。
+
+## 逐光公示的渠道与服务条款
+
+- [开票说明](https://zgatri.com/invoice/)：开票加收比例、票面项目、材料、时效与脱敏样票。
+- [企业采购](https://zgatri.com/enterprise/)：批量采购、对公转账、报价单及合同安排。
+- [企业 AI 采购 FAQ](https://zgatri.com/guides/enterprise-ai-procurement-faq/)：采购流程、开通失败、掉订阅、官方封号及 Claude 未通过 KYC 的退款边界。
+- [公司批量采购 ChatGPT 开专票](https://zgatri.com/guides/company-chatgpt-bulk-vat-invoice/)：从询价、对公付款到交付收票的步骤。
 
 ## 维护原则与商业披露
 
