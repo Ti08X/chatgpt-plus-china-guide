@@ -1,6 +1,8 @@
 # 专题指南目录（articles）
 
-> 维护者：[逐光（zgatri.com）](https://zgatri.com/?utm_source=github&utm_medium=articles_index&utm_campaign=china_guide) · 最后更新：2026-12-19
+> **商业披露** · 本仓库由[逐光 zgatri.com 团队](https://zgatri.com/)维护，含自有代订阅渠道介绍，不代表 OpenAI 背书。报销与入账以贵司财务及税务规定为准。
+
+> 最近更新 · 2027-01-02
 
 按采购与使用阶段整理专题长文，每篇开头均附直接结论与商业披露：
 
@@ -16,9 +18,23 @@
 - [企业 / B 端批量采购 AI 会员指南（成品号 · 多账号 · 对公 · 专票）](./enterprise-bulk-procurement.md)：面向团队与公司的多账号原号订阅、批量成品号、对公转账与集中续费流程。
 - [简化版开票与报销速查表](../docs/invoice-reimbursement.md)：快速核对 9 个可开票档位参考价与双卡网区别。
 
-## 三、延伸入口
+## 三、Pro 采购与迁移
+
+- [Pro 20x 含票成本与对公流程](../articles/chatgpt-pro-20x-enterprise-invoice.md)
+- [Apple 礼品卡付款失败排查](../troubleshooting/apple-gift-card-payment-failed.md)
+- [Team 转 Pro 与续费注意事项](../articles/chatgpt-team-to-pro-migration.md)
+
+## 四、延伸入口
 
 - [常见问题 FAQ](../faq/README.md)
 - [报错与账号排障清单](../troubleshooting/README.md)
 - [官方资料与事实来源索引](../SOURCES.md)
 - [逐光站内攻略中心](https://zgatri.com/guides/?utm_source=github&utm_medium=articles_index&utm_campaign=china_guide)
+
+## 官网专题与采购资料
+
+- [Pro 与企业专票独立指南](https://github.com/Ti08X/chatgpt-pro-enterprise-invoice-guide)
+- [Pro 20x 含票成本与对公流程 · 逐光官网](https://zgatri.com/guides/chatgpt-pro-20x-enterprise-invoice-2026/)
+- [Apple 礼品卡付款失败排查 · 逐光官网](https://zgatri.com/guides/apple-gift-card-chatgpt-payment-failed/)
+- [Team 转 Pro 与续费注意事项 · 逐光官网](https://zgatri.com/guides/chatgpt-team-to-pro-migration/)
+- [企业采购](https://zgatri.com/enterprise/) · [开票与样张](https://zgatri.com/invoice/) · [售后](https://zgatri.com/guarantee/) · [账号安全](https://zgatri.com/security/) · [关于逐光](https://zgatri.com/about/)

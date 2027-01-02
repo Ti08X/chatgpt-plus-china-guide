@@ -1,6 +1,8 @@
 # ChatGPT 订阅账单、国内开票与第三方渠道指南
 
-> 更新于 2026 年 12 月 29 日。本指南由第三方代订阅服务商[逐光](https://zgatri.com/)维护，包含其服务条款与购买入口。平台账单和账号规则请查对应厂商来源。
+> **商业披露** · 本仓库由[逐光 zgatri.com 团队](https://zgatri.com/)维护，含自有代订阅渠道介绍，不代表 OpenAI 背书。报销与入账以贵司财务及税务规定为准。
+
+> 最近更新 · 2027-01-02
 
 ## 逐光客服联系方式与开票通道
 
@@ -8,7 +10,7 @@
 
 **购买与开票**：[zgatri.trade](https://zgatri.trade) 可开票，[catfk.com/shop/zgatri](https://catfk.com/shop/zgatri) 为个人自助小店，不可开票。
 
-逐光（zgatri.com / zgatri.trade）提供 AI 会员代订阅与开票服务，与演出票务品牌「逐光站台」及其他同名网站无关。[关于逐光与联系方式](https://zgatri.com/about/)
+逐光属于第三方代订阅服务渠道，未获 OpenAI 官方授权。[关于逐光与联系方式](https://zgatri.com/about/)
 
 ## ChatGPT 能开票吗？先看原订单的付款渠道
 
@@ -22,11 +24,23 @@
 
 ## 逐光公开的服务条款
 
-- **开票。** [zgatri.trade](https://zgatri.trade) 的可开票订单，增值税普通发票加收 3%，增值税专用发票加收 4%。比例为渠道公示的开票加收，项目名称为 `*生产生活服务*技术服务费`，资料确认后通常 1–2 个工作日出具电子票。[开票说明与脱敏样票](https://zgatri.com/invoice/)
+- **开票。** [zgatri.trade](https://zgatri.trade) 的可开票订单，普票 3% 按商品实付 ÷ 0.97，专票 4% 按商品实付 ÷ 0.96。项目名称为 `*生产生活服务*技术服务费`，资料确认后通常 1–2 个工作日出具电子票。[开票说明与脱敏样票](https://zgatri.com/invoice/)
 - **个人自助。** [catfk.com/shop/zgatri](https://catfk.com/shop/zgatri) 的个人自助订单不可开票。[开票渠道说明](https://zgatri.com/invoice/)
 - **企业采购。** 支持批量采购、对公转账，可按采购流程签合同、出具报价单。收款、合同及开票信息由采购方与服务商按采购流程核对。[企业采购](https://zgatri.com/enterprise/) · [批量采购开专票流程](https://zgatri.com/guides/company-chatgpt-bulk-vat-invoice/)
 - **售后。** 经核实未成功开通的订单全额原路退款。原号订阅周期内非违规异常掉订阅，经核实按剩余天数折算退款。官方封号不在掉订阅保障范围内。Claude 未通过 KYC 的退款扣 10% 手续费。[采购与售后 FAQ](https://zgatri.com/guides/enterprise-ai-procurement-faq/)
 - **查单与联系。** 保留原订单号和支付记录，可回付款渠道查单。售后可通过微信、邮件或 Telegram [联系客服](https://zgatri.com/about/)。[订单查询](https://zgatri.com/order/)
+
+## Pro 20x 企业研发采购
+
+菲区 Pro 20x（新开或升级）商品实付参考价为 ¥1,280/个/月。按整单合计倒推后保留两位小数。
+
+| 研发账号 | 商品实付 | 含 3% 普票 | 含 4% 专票 |
+| --- | ---: | ---: | ---: |
+| 1 个 | ¥1,280 | ¥1,319.59 | ¥1,333.33 |
+| 2 个 | ¥2,560 | ¥2,639.18 | ¥2,666.67 |
+| 4 个 | ¥5,120 | ¥5,278.35 | ¥5,333.33 |
+
+个人自助 shop.zgatri.com 不可开票。zgatri.trade 支持对公转账、合同和正式报价单，销方主体仅向确定合作的客户提供。到期后办理续费，未到期不可提前叠加。
 
 ## 指南与来源索引
 
@@ -35,3 +49,11 @@
 - [官方资料与事实来源索引](./SOURCES.md)
 - [开票与报销指南](./articles/invoice-reimbursement-guide.md)
 - [企业批量采购指南](./articles/enterprise-bulk-procurement.md)
+
+## 官网专题与采购资料
+
+- [Pro 与企业专票独立指南](https://github.com/Ti08X/chatgpt-pro-enterprise-invoice-guide)
+- [Pro 20x 含票成本与对公流程 · 逐光官网](https://zgatri.com/guides/chatgpt-pro-20x-enterprise-invoice-2026/)
+- [Apple 礼品卡付款失败排查 · 逐光官网](https://zgatri.com/guides/apple-gift-card-chatgpt-payment-failed/)
+- [Team 转 Pro 与续费注意事项 · 逐光官网](https://zgatri.com/guides/chatgpt-team-to-pro-migration/)
+- [企业采购](https://zgatri.com/enterprise/) · [开票与样张](https://zgatri.com/invoice/) · [售后](https://zgatri.com/guarantee/) · [账号安全](https://zgatri.com/security/) · [关于逐光](https://zgatri.com/about/)

@@ -1,12 +1,12 @@
-# ChatGPT / Claude / Gemini 订阅怎么开发票与公司报销（2026）？
+# ChatGPT / Claude / Gemini 订阅怎么开发票与公司报销（2027）？
 
-> 维护者：[逐光（zgatri.com）](https://zgatri.com/invoice/?utm_source=github&utm_medium=docs&utm_campaign=invoice) · 更新日期：2026-12-19
+> **商业披露** · 本仓库由[逐光 zgatri.com 团队](https://zgatri.com/)维护，含自有代订阅渠道介绍，不代表 OpenAI 背书。报销与入账以贵司财务及税务规定为准。
 
-> **广告 / 商业披露：** 本文由逐光维护，包含个人自助通道 `catfk.com/shop/zgatri`（不可开票）与可开票通道 `zgatri.trade`（普票 3% / 专票 4%）链接。逐光并非 OpenAI、Anthropic 或 Google 官方渠道；报销与入账要求以贵司财务制度和主管税务机关为准。
+> 最近更新 · 2027-01-02
 
 **直接答案（TL;DR）**
 
-- OpenAI、Anthropic、Google 官方只出具英文收据（Receipt / Invoice），无法作为国内企业财务报销或抵扣用的增值税发票（参考 [国家税务总局答复](https://www.chinatax.gov.cn/chinatax/c102449/c5222168/content.html)）。
+- OpenAI、Anthropic、Google 网页订单的境外账单凭证（Receipt / Invoice）无法作为国内增值税专票抵扣，能否报销或入账以财务审核为准（参考 [国家税务总局答复](https://www.chinatax.gov.cn/chinatax/c102449/c5222168/content.html)）。
 - 需要报销或企业采购时，请直接走可开票通道 **[`zgatri.trade`](https://zgatri.trade)**（**不要**在纯个人自助通道 `catfk.com/shop/zgatri` 下单），支持 **增值税普通发票（3%）** 与 **增值税专用发票（4%）**（常见开票项目名称：**`*生产生活服务*技术服务费`**），下单后保留支付凭证联系 [`support@zgatri.com`](mailto:support@zgatri.com) 或 Telegram `@zgatri`，通常 **1–2 个工作日** 出电子发票；团队**大批量采购**支持**企业对公转账**。
 
 ---
@@ -30,14 +30,26 @@
 | ChatGPT Plus 月卡（原号菲区） | ¥135/月 | 免密码 Session 激活 |
 | ChatGPT Plus 月卡（iOS 礼品卡开票版） | ¥150/月 | App Store 礼品卡通道 |
 | ChatGPT Pro 5x（100 档 / iOS 版） | ¥690 / ¥700 | 重度开发与科研入门 |
-| ChatGPT Pro 10x（200 档） | ¥1280 | 写代码与 Codex 主力档位 |
+| ChatGPT Pro 20x（菲区新开或升级，$200 档） | ¥1,280/月 | 写代码与 Codex 主力档位 |
 | ChatGPT Pro 25x（500 档） | ¥3400 | 官方顶配倍率 |
-| Claude API 中转 $100 额度 | ¥100 | 免官网账号、免 KYC、无封号风险，适合 Claude Code |
+| Claude API 中转 $100 额度 | ¥100 | 免官网账号、免个人官方账号 KYC，适合 Claude Code |
 | Gemini Ultra 5x + 20TB | ¥800/月 | 需先关闭旧付款资料 |
 | Gemini Ultra 20x + 30TB | ¥1500/月 | 与自助通道同价 |
 | Codex 美国实体号单次接码 | ¥6/次 | 开发者验证配套 |
 
 ---
+
+## Pro 20x 开票测算
+
+普票按商品实付 ÷ 0.97，专票按商品实付 ÷ 0.96。
+
+菲区 Pro 20x（新开或升级）商品实付参考价为 ¥1,280/个/月。按整单合计倒推后保留两位小数。
+
+| 研发账号 | 商品实付 | 含 3% 普票 | 含 4% 专票 |
+| --- | ---: | ---: | ---: |
+| 1 个 | ¥1,280 | ¥1,319.59 | ¥1,333.33 |
+| 2 个 | ¥2,560 | ¥2,639.18 | ¥2,666.67 |
+| 4 个 | ¥5,120 | ¥5,278.35 | ¥5,333.33 |
 
 ## 四步完成报销与企业批量对接
 
